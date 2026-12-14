@@ -27,7 +27,6 @@
 
 ### Engineering, Publications & Decks
 - **Medium:** [https://medium.com/@scaleavant](https://medium.com/@scaleavant)
-- **DEV Community:** [https://dev.to/scaleavant](https://dev.to/scaleavant)
 - **Hashnode:** [https://hashnode.com/@scaleavant](https://hashnode.com/@scaleavant)
 - **SlideShare:** [https://www.slideshare.net/scaleavant](https://www.slideshare.net/scaleavant)
 - **Speaker Deck:** [https://speakerdeck.com/scaleavant](https://speakerdeck.com/scaleavant)
